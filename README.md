@@ -1,5 +1,5 @@
 # GitHub
-- i. Git
-- ii. Github
-- iii. Repo
-- iv. Commit
+### Git
+### Github
+###  Repo
+###  Commit
