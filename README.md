@@ -1,2 +1,5 @@
 # GitHub
-This is for the information.
+i. Git
+ii. Github
+iii. Repo
+iv. Commit
