@@ -6,4 +6,4 @@
 ###  iii. Repo:
 - Holds your project files and they change history.
 ### iv. Commit:
--A saved snapshot of your changes with a short message.
+- A saved snapshot of your changes with a short message.
